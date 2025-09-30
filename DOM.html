@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM</title>
+    </head>
+    <body>
+      <p id="name"></p>
+     <script>
+      let name="G.V.L.K.VARSHITHA";
+      let birthyear=2004;
+      console.log(`user name:  ${name}`);
+      console.log(`birthyear:  ${birthyear}`);
+      const name1="G.V.L.K.VARSHITHA";
+      const birthYear=2004;
+      console.log(`user name:  ${name1}`);
+      console.log(`birthyear:  ${birthYear}`);
+        const array=["mango"];
+      const age=21;
+        console.log(`My favourite fruit is  ${array} and I am  ${age} years old`);
+        let arr1=[1,2,3];
+        let arr2=[...arr1,4,5,6];
+        console.log(arr2);
+        const doublenum=num=>num*2;
+        console.log(doublenum(25));
+        function num(...nums){
+          return nums.reduce((total,n)=>total*n,1);
+        }
+        console.log(num(1,2));
+        console.log(num(2,9));
+        </script>
+    </body>
+</html>
